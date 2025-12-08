@@ -10,7 +10,7 @@ import ProjectsPortfolio from '@/components/ProjectsPortfolio';
 const content = {
   en: {
     nav: {
-      about: "About",
+      about: "About",  
       services: "Services",
       projects: "Projects",
       contact: "Contact"
