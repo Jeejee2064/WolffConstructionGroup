@@ -20,8 +20,7 @@ export const projectsData = {
         '/bot/bot1.JPG',
         '/bot/bot2.JPG',
         '/bot/bot3.JPG',
-        '/bot/bot4.jpg',
-        '/bot/bot5.JPG'
+         '/bot/bot5.JPG'
       ]
     },
     {
@@ -35,8 +34,7 @@ export const projectsData = {
         '/bot/bot1.JPG',
         '/bot/bot2.JPG',
         '/bot/bot3.JPG',
-        '/bot/bot4.jpg',
-        '/bot/bot5.JPG'
+         '/bot/bot5.JPG'
       ]
     },
     {
@@ -50,8 +48,7 @@ export const projectsData = {
         '/bot/bot1.JPG',
         '/bot/bot2.JPG',
         '/bot/bot3.JPG',
-        '/bot/bot4.jpg',
-        '/bot/bot5.JPG'
+         '/bot/bot5.JPG'
       ]
     }
   ],
@@ -67,8 +64,7 @@ export const projectsData = {
         '/bot/bot1.JPG',
         '/bot/bot2.JPG',
         '/bot/bot3.JPG',
-        '/bot/bot4.jpg',
-        '/bot/bot5.JPG'
+         '/bot/bot5.JPG'
       ]
     },
     {
@@ -82,8 +78,7 @@ export const projectsData = {
         '/bot/bot1.JPG',
         '/bot/bot2.JPG',
         '/bot/bot3.JPG',
-        '/bot/bot4.jpg',
-        '/bot/bot5.JPG'
+         '/bot/bot5.JPG'
       ]
     }
   ],
