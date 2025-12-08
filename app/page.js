@@ -5,7 +5,6 @@ import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion'
 import { Phone, Mail, MapPin, ChevronDown, Globe, X, Hammer, Wrench, Truck, Building, Check } from 'lucide-react';
 import Image from 'next/image';
 import Whatsapp from '@/components/Whatsapp';
-import ProjectsPortfolio from '@/components/ProjectsPortfolio';
 // Content in both languages
 const content = {
   en: {
@@ -1052,7 +1051,6 @@ const handleSmoothScroll = (href) => {
         </div>
       </section>
 
-     <ProjectsPortfolio/>
 
       {/* Quality & Service Areas */}
       <section className="py-24 px-6">
